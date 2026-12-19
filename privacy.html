@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — ChatArchive</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>article{max-width:760px;margin:0 auto;padding:48px 24px 80px}article h1{font-size:34px;text-align:left}article h2{font-size:20px;text-align:left;margin:30px 0 8px}article p,article li{color:#4a4842;font-size:15px}article li{margin-bottom:6px}</style>
+</head>
+<body>
+  <header><div class="wrap nav"><a class="brand" href="index.html"><img src="icon128.png" alt="" width="32" height="32" /><span>ChatArchive</span></a><nav><a href="index.html">Home</a><a href="app/app.html">Web app</a></nav></div></header>
+  <article>
+    <h1>Privacy Policy</h1>
+    <p>Last updated: 19 December 2026</p>
+    <p>ChatArchive is a local-first web app and browser extension (Microsoft Edge, Firefox). This policy explains, in plain words, what ChatArchive does with your information.</p>
+
+    <h2>1. We do not collect or transmit your data</h2>
+    <ul>
+      <li>ChatArchive has no servers, no accounts and no analytics.</li>
+      <li>It makes <strong>no network requests</strong> to load the app or process your conversations. Your conversations, folders, prompts and settings are stored only in your browser’s local database (IndexedDB) on your device.</li>
+      <li>The developer cannot see, receive or recover any of your data.</li>
+      <li>The extension requests only the <code>storage</code> and <code>unlimitedStorage</code> permissions. It does not request access to any website and has no content scripts. The web app requests no browser permissions at all.</li>
+    </ul>
+
+    <h2>2. Files you choose to import or export</h2>
+    <p>When you select an export file (for example a ChatGPT ZIP or a Claude JSON file), the file is read in your browser and parsed locally. It is never uploaded. Exports you create (Markdown, JSON, ZIP, backup) are saved directly to your computer by your browser.</p>
+
+    <h2>3. Payments</h2>
+    <p>Pro licenses and payments are processed by our merchant of record, <strong>Paddle.com Market Ltd</strong>. Paddle handles payment details, invoices and applicable taxes; the developer never receives your card information. To validate a license, the extension may send your license key to Paddle’s license API; this contains no conversation data. See Paddle’s privacy policy for how Paddle handles payment data.</p>
+
+    <h2>4. Data stored on your device (web app and extension)</h2>
+    <ul>
+      <li>Imported conversations and their messages (local only)</li>
+      <li>Folders, stars, tags, notes and saved prompts (local only)</li>
+      <li>License status (license key and activation date) and preferences (local only)</li>
+    </ul>
+    <p>You can delete all of this at any time with “Delete all data” in Settings, by clearing this site’s data in your browser (web app), or by removing the extension. Web-app data lives in the browser’s IndexedDB for this site only; a private window keeps its own temporary copy.</p>
+
+    <h2>5. Children</h2>
+    <p>ChatArchive is not directed to children under 13.</p>
+
+    <h2>6. Changes</h2>
+    <p>If a future version adds any feature that sends data off your device (for example optional cloud sync), it will be off by default, disclosed clearly, and this policy will be updated before that feature ships.</p>
+
+    <h2>7. Limited Use statement</h2>
+    <p>ChatArchive does not use Google APIs and does not transfer any user data to third parties. The Chrome Web Store User Data Policy, including the Limited Use requirements, applies to any distribution platform that requires it; our practice is to collect nothing.</p>
+
+    <h2>8. Contact</h2>
+    <p>Questions: open an issue on our GitHub repository (<a href="https://github.com/lkj-droid/chatarchive">github.com/lkj-droid/chatarchive</a>).</p>
+  </article>
+</body>
+</html>

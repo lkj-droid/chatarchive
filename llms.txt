@@ -1,0 +1,22 @@
+# ChatArchive
+
+> ChatArchive is a local-first web app and browser extension (Microsoft Edge, Firefox) that imports your official ChatGPT or Claude data export and turns it into a searchable, private vault — then exports clean Markdown (Obsidian / Notion ready). No account, no server, no uploads. Free to start: the web app runs in any browser with nothing to install.
+
+## Links
+- Web app (install-free, any browser): app/app.html
+- Landing page: index.html
+- Privacy policy: privacy.html
+
+## Key facts
+- Runs 100% locally in the browser. Everything is stored in the browser's IndexedDB on the user's device. No host permissions, no content scripts, no network requests.
+- Extension permissions: storage, unlimitedStorage only. The web app requests no permissions.
+- Imports: ChatGPT export ZIP (conversations.json with mapping/current_node), Claude export JSON (chat_messages), generic JSON.
+- Features: full-text search (English and Korean), folders, stars, reader, Markdown with YAML frontmatter, JSON export, Markdown ZIP export (Pro), prompt library with {{variables}}, backup & restore.
+- Pricing: Free (75 conversations, 3 folders, 10 prompts) · Pro $9.99/month, $59/year, $99 lifetime.
+- Not affiliated with OpenAI, Anthropic or Google.
+
+## FAQ
+- Do I need to install anything? No. Open app/app.html in any modern browser. Edge and Firefox extensions are free and being prepared for their stores.
+- How do I export my ChatGPT data? ChatGPT → Settings → Data controls → Export data → download the emailed ZIP → import it in ChatArchive.
+- Where is my data stored? Only in the browser's local IndexedDB on the user's device.
+- Does it read my open ChatGPT tab? No.
